@@ -1,0 +1,202 @@
+{
+    "P001": {
+        "name": "Aarav Sharma",
+        "city": "Delhi",
+        "age": 28,
+        "gender": "male",
+        "height": 1.75,
+        "weight": 68,
+        "bmi": 22.2,
+        "verdict": "normal"
+    },
+    "P002": {
+        "name": "Priya Verma",
+        "city": "Mumbai",
+        "age": 25,
+        "gender": "female",
+        "height": 1.62,
+        "weight": 47,
+        "bmi": 17.91,
+        "verdict": "underweight"
+    },
+    "P003": {
+        "name": "Rohan Gupta",
+        "city": "Bengaluru",
+        "age": 34,
+        "gender": "male",
+        "height": 1.8,
+        "weight": 90,
+        "bmi": 27.78,
+        "verdict": "overweight"
+    },
+    "P004": {
+        "name": "Ananya Singh",
+        "city": "Varanasi",
+        "age": 29,
+        "gender": "female",
+        "height": 1.6,
+        "weight": 82,
+        "bmi": 32.03,
+        "verdict": "obese"
+    },
+    "P005": {
+        "name": "Vikram Patel",
+        "city": "Ahmedabad",
+        "age": 42,
+        "gender": "male",
+        "height": 1.72,
+        "weight": 54,
+        "bmi": 18.25,
+        "verdict": "underweight"
+    },
+    "P006": {
+        "name": "Neha Joshi",
+        "city": "Pune",
+        "age": 31,
+        "gender": "female",
+        "height": 1.65,
+        "weight": 65,
+        "bmi": 23.88,
+        "verdict": "normal"
+    },
+    "P007": {
+        "name": "Arjun Mehta",
+        "city": "Jaipur",
+        "age": 36,
+        "gender": "male",
+        "height": 1.78,
+        "weight": 101,
+        "bmi": 31.88,
+        "verdict": "obese"
+    },
+    "P008": {
+        "name": "Ishita Das",
+        "city": "Kolkata",
+        "age": 24,
+        "gender": "female",
+        "height": 1.58,
+        "weight": 64,
+        "bmi": 25.64,
+        "verdict": "overweight"
+    },
+    "P009": {
+        "name": "Kabir Khan",
+        "city": "Hyderabad",
+        "age": 27,
+        "gender": "male",
+        "height": 1.83,
+        "weight": 60,
+        "bmi": 17.92,
+        "verdict": "underweight"
+    },
+    "P010": {
+        "name": "Meera Iyer",
+        "city": "Chennai",
+        "age": 38,
+        "gender": "female",
+        "height": 1.64,
+        "weight": 72,
+        "bmi": 26.77,
+        "verdict": "overweight"
+    },
+    "P011": {
+        "name": "Aditya Rao",
+        "city": "Lucknow",
+        "age": 45,
+        "gender": "male",
+        "height": 1.7,
+        "weight": 88,
+        "bmi": 30.45,
+        "verdict": "obese"
+    },
+    "P012": {
+        "name": "Sneha Nair",
+        "city": "Kochi",
+        "age": 26,
+        "gender": "female",
+        "height": 1.67,
+        "weight": 57,
+        "bmi": 20.44,
+        "verdict": "normal"
+    },
+    "P013": {
+        "name": "Rahul Mishra",
+        "city": "Patna",
+        "age": 32,
+        "gender": "male",
+        "height": 1.76,
+        "weight": 76,
+        "bmi": 24.54,
+        "verdict": "normal"
+    },
+    "P014": {
+        "name": "Kavya Reddy",
+        "city": "Visakhapatnam",
+        "age": 30,
+        "gender": "female",
+        "height": 1.55,
+        "weight": 41,
+        "bmi": 17.07,
+        "verdict": "underweight"
+    },
+    "P015": {
+        "name": "Siddharth Jain",
+        "city": "Indore",
+        "age": 40,
+        "gender": "male",
+        "height": 1.82,
+        "weight": 108,
+        "bmi": 32.6,
+        "verdict": "obese"
+    },
+    "P016": {
+        "name": "Diya Sen",
+        "city": "Bhubaneswar",
+        "age": 23,
+        "gender": "female",
+        "height": 1.61,
+        "weight": 56,
+        "bmi": 21.6,
+        "verdict": "normal"
+    },
+    "P017": {
+        "name": "Manav Shah",
+        "city": "Surat",
+        "age": 35,
+        "gender": "male",
+        "height": 1.74,
+        "weight": 82,
+        "bmi": 27.08,
+        "verdict": "overweight"
+    },
+    "P018": {
+        "name": "Riya Kapoor",
+        "city": "Chandigarh",
+        "age": 33,
+        "gender": "female",
+        "height": 1.68,
+        "weight": 87,
+        "bmi": 30.82,
+        "verdict": "obese"
+    },
+    "P019": {
+        "name": "Nikhil Yadav",
+        "city": "Kanpur",
+        "age": 22,
+        "gender": "male",
+        "height": 1.79,
+        "weight": 56,
+        "bmi": 17.48,
+        "verdict": "underweight"
+    },
+    "P020": {
+        "name": "Aditi Kulkarni",
+        "city": "Nagpur",
+        "age": 48,
+        "gender": "female",
+        "height": 1.59,
+        "weight": 60,
+        "bmi": 23.73,
+        "verdict": "normal"
+    }
+}
